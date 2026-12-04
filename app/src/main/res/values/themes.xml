@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.TugasKu" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/tu_primary</item>
+        <item name="colorOnPrimary">@color/tu_on_primary</item>
+        <item name="colorPrimaryContainer">@color/tu_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/tu_on_primary_container</item>
+    </style>
+
+</resources>

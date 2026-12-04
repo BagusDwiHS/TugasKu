@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="tu_primary">#3F51B5</color>
+    <color name="tu_on_primary">#FFFFFF</color>
+    <color name="tu_primary_container">#E8EAF6</color>
+    <color name="tu_on_primary_container">#1A237E</color>
+</resources>
